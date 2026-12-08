@@ -1,0 +1,23 @@
+{
+  "name": "grow-grid",
+  "version": "1.0.0",
+  "description": "StarGrid - Engineering for Real Farm Needs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zarvinraj148-png/Grow-Grid.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zarvinraj148-png/Grow-Grid/issues"
+  },
+  "homepage": "https://github.com/zarvinraj148-png/Grow-Grid#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
